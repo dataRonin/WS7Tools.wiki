@@ -1,0 +1,1 @@
+The first thing I did with node.js that I used in a public setting. I'm still stuck on local host, and I don't know how to get from here to windows server. But it's a useful exercise and background for when I need something like this in the future. 
