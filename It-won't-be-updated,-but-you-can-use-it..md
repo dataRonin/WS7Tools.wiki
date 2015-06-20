@@ -1,0 +1,3 @@
+Please feel free to use this Tool kit as a template for your own future graphic tool. I needed to have a way to visualize and move through a data set we had online in a specific way, and this was a fast one. I don't think I'll end up updating this project, since it was just for a presentation, but I hope that in the future I or others can use it as a backboard for making other presentations more quickly. 
+
+The data on here is public and not connected to our server, it is your for the using. 
